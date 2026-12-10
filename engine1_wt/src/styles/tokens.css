@@ -1,0 +1,153 @@
+/**
+ * MEDIROUTE DESIGN TOKENS & SYSTEM VARIABLES
+ * Engine 1 — Web Technology (WT)
+ * Brand: The Logistics Intelligence Hub (Hubballi–Dharwad)
+ */
+
+:root {
+  /* =====================================================================
+     BRAND & ACCENT PALETTE
+     ===================================================================== */
+  --mr-electric-blue: #3978F6;
+  --mr-electric-blue-hover: #2762DB;
+  --mr-electric-blue-subtle: rgba(57, 120, 246, 0.12);
+  --mr-electric-blue-glow: rgba(57, 120, 246, 0.35);
+
+  --mr-cyan: #35C8E8;
+  --mr-cyan-hover: #22B5D4;
+  --mr-cyan-subtle: rgba(53, 200, 232, 0.12);
+  --mr-cyan-glow: rgba(53, 200, 232, 0.35);
+
+  /* Gradients */
+  --mr-gradient-brand: linear-gradient(135deg, #35C8E8 0%, #3978F6 100%);
+  --mr-gradient-glow: linear-gradient(180deg, rgba(53, 200, 232, 0.15) 0%, rgba(57, 120, 246, 0.02) 100%);
+  --mr-gradient-surface-dark: linear-gradient(180deg, #17243A 0%, #111C2E 100%);
+  --mr-gradient-radar: radial-gradient(circle, rgba(53, 200, 232, 0.18) 0%, rgba(11, 18, 32, 0) 70%);
+
+  /* =====================================================================
+     STATUS COLORS
+     ===================================================================== */
+  --mr-status-success: #20C997;
+  --mr-status-success-bg: rgba(32, 201, 151, 0.12);
+  --mr-status-success-border: rgba(32, 201, 151, 0.3);
+
+  --mr-status-warning: #F5AD42;
+  --mr-status-warning-bg: rgba(245, 173, 66, 0.12);
+  --mr-status-warning-border: rgba(245, 173, 66, 0.3);
+
+  --mr-status-error: #F06464;
+  --mr-status-error-bg: rgba(240, 100, 100, 0.12);
+  --mr-status-error-border: rgba(240, 100, 100, 0.3);
+
+  --mr-status-info: #35C8E8;
+  --mr-status-info-bg: rgba(53, 200, 232, 0.12);
+  --mr-status-info-border: rgba(53, 200, 232, 0.3);
+
+  /* =====================================================================
+     DARK PALETTE (Default / Manager Command Centre)
+     ===================================================================== */
+  --mr-dark-bg: #0B1220;
+  --mr-dark-surface: #111C2E;
+  --mr-dark-surface-hover: #152238;
+  --mr-dark-secondary-surface: #17243A;
+  --mr-dark-border: #263750;
+  --mr-dark-border-subtle: rgba(38, 55, 80, 0.6);
+  --mr-dark-text-primary: #F0F4FC;
+  --mr-dark-text-secondary: #94A3B8;
+  --mr-dark-text-muted: #64748B;
+  --mr-dark-text-inverse: #0B1220;
+
+  /* =====================================================================
+     LIGHT PALETTE (Driver Interface / High Clarity Mobile)
+     ===================================================================== */
+  --mr-light-bg: #F5F7FB;
+  --mr-light-surface: #FFFFFF;
+  --mr-light-surface-hover: #F8FAFD;
+  --mr-light-secondary-surface: #EDF2F7;
+  --mr-light-border: #E5EAF1;
+  --mr-light-border-subtle: #E2E8F0;
+  --mr-light-text-primary: #172033;
+  --mr-light-text-secondary: #6B778C;
+  --mr-light-text-muted: #8F9CAE;
+  --mr-light-text-inverse: #FFFFFF;
+
+  /* =====================================================================
+     TYPOGRAPHY SCALE (Inter + Manrope)
+     ===================================================================== */
+  --mr-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --mr-font-display: 'Manrope', 'Inter', -apple-system, sans-serif;
+  --mr-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --mr-text-xs: 0.75rem;     /* 12px */
+  --mr-text-sm: 0.84375rem;  /* 13.5px */
+  --mr-text-base: 0.9375rem; /* 15px */
+  --mr-text-md: 1.0625rem;   /* 17px */
+  --mr-text-lg: 1.1875rem;   /* 19px */
+  --mr-text-xl: 1.375rem;    /* 22px */
+  --mr-text-2xl: 1.625rem;   /* 26px */
+  --mr-text-3xl: 2rem;       /* 32px */
+  --mr-text-4xl: 2.5rem;     /* 40px */
+  --mr-text-5xl: 3.25rem;    /* 52px */
+
+  --mr-weight-regular: 400;
+  --mr-weight-medium: 500;
+  --mr-weight-semibold: 600;
+  --mr-weight-bold: 700;
+  --mr-weight-black: 900;
+
+  /* =====================================================================
+     SPACING SYSTEM (4px baseline)
+     ===================================================================== */
+  --mr-space-1: 0.25rem;  /* 4px */
+  --mr-space-2: 0.5rem;   /* 8px */
+  --mr-space-3: 0.75rem;  /* 12px */
+  --mr-space-4: 1rem;     /* 16px */
+  --mr-space-5: 1.25rem;  /* 20px */
+  --mr-space-6: 1.5rem;   /* 24px */
+  --mr-space-8: 2rem;     /* 32px */
+  --mr-space-10: 2.5rem;  /* 40px */
+  --mr-space-12: 3rem;    /* 48px */
+  --mr-space-16: 4rem;    /* 64px */
+
+  /* =====================================================================
+     BORDER RADII
+     ===================================================================== */
+  --mr-radius-xs: 4px;
+  --mr-radius-sm: 8px;
+  --mr-radius-md: 12px;
+  --mr-radius-lg: 16px;
+  --mr-radius-xl: 22px;
+  --mr-radius-full: 9999px;
+
+  /* =====================================================================
+     SHADOWS & ELEVATION
+     ===================================================================== */
+  --mr-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+  --mr-shadow-md: 0 4px 14px rgba(0, 0, 0, 0.18);
+  --mr-shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.28);
+  --mr-shadow-glow-blue: 0 0 25px rgba(57, 120, 246, 0.35);
+  --mr-shadow-glow-cyan: 0 0 25px rgba(53, 200, 232, 0.35);
+  --mr-shadow-inner-glow: inset 0 1px 1px rgba(255, 255, 255, 0.08);
+
+  /* =====================================================================
+     TRANSITIONS & MOTION
+     ===================================================================== */
+  --mr-transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --mr-transition-base: 220ms cubic-bezier(0.4, 0, 0.2, 1);
+  --mr-transition-smooth: 350ms cubic-bezier(0.16, 1, 0.3, 1);
+  --mr-transition-spring: 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* =====================================================================
+     Z-INDEX SYSTEM
+     ===================================================================== */
+  --mr-z-base: 1;
+  --mr-z-card: 10;
+  --mr-z-header: 50;
+  --mr-z-dropdown: 100;
+  --mr-z-drawer: 200;
+  --mr-z-modal-backdrop: 300;
+  --mr-z-modal: 310;
+  --mr-z-toast: 400;
+  --mr-z-tooltip: 500;
+}
+

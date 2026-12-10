@@ -1,0 +1,59 @@
+/**
+ * THEME: MANAGER COMMAND CENTRE (DARK LOGISTICS AESTHETIC)
+ * High information density, illuminated telemetry accents, radar overlays
+ */
+
+.theme-manager {
+  --bg-primary: var(--mr-dark-bg);
+  --bg-surface: var(--mr-dark-surface);
+  --bg-surface-hover: var(--mr-dark-surface-hover);
+  --bg-surface-secondary: var(--mr-dark-secondary-surface);
+  --border-color: var(--mr-dark-border);
+  --border-subtle: var(--mr-dark-border-subtle);
+
+  --text-primary: var(--mr-dark-text-primary);
+  --text-secondary: var(--mr-dark-text-secondary);
+  --text-muted: var(--mr-dark-text-muted);
+
+  --accent-primary: var(--mr-electric-blue);
+  --accent-primary-hover: var(--mr-electric-blue-hover);
+  --accent-cyan: var(--mr-cyan);
+  --accent-glow: var(--mr-electric-blue-glow);
+
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  color-scheme: dark;
+}
+
+/* Futuristic Scanline / Grid Background Pattern for Command Centre */
+.theme-manager .command-grid-bg {
+  background-image: 
+    linear-gradient(to right, rgba(38, 55, 80, 0.25) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(38, 55, 80, 0.25) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Glassmorphism Panel */
+.theme-manager .glass-panel {
+  background: rgba(17, 28, 46, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--mr-shadow-md), var(--mr-shadow-inner-glow);
+}
+
+/* Active Telemetry Glow Border */
+.theme-manager .telemetry-card {
+  position: relative;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--mr-radius-md);
+  transition: border-color var(--mr-transition-base), box-shadow var(--mr-transition-base), transform var(--mr-transition-base);
+}
+
+.theme-manager .telemetry-card:hover {
+  border-color: var(--mr-cyan);
+  box-shadow: 0 8px 24px rgba(53, 200, 232, 0.12);
+  transform: translateY(-2px);
+}
+

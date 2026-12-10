@@ -1,0 +1,143 @@
+/**
+ * MEDIROUTE DEVELOPMENT FIXTURES — WAREHOUSE & PHARMACIES
+ * -------------------------------------------------------------
+ * NOTICE: These are temporary frontend development fixtures
+ * used solely for UI preview and component testing during Phase 2.
+ * They will be replaced by Engine 3 (DBMS MySQL) in Phase 6.
+ * -------------------------------------------------------------
+ * Standard Rule: The central distribution hub is strictly termed
+ * WAREHOUSE (never depot).
+ */
+
+export const DEV_WAREHOUSE = {
+  id: 'WH-HUB-01',
+  name: 'Hubballi Central Pharmaceutical Logistics Hub',
+  shortName: 'Hubballi Central Warehouse',
+  category: 'Central Distribution Warehouse',
+  address: 'Commercial Warehouse Block A, APMC Yard, Amargol, Hubballi, Karnataka 580025',
+  corridor: 'PB Road (Old NH4) Twin-City Corridor',
+  coordinates: {
+    lat: 15.3920,
+    lng: 75.0980,
+  },
+  operatingHours: '06:00 - 22:00 IST',
+  dispatchBays: 4,
+  coldChainCapacity: '1,500 Liters (2°C - 8°C)',
+  dryStorageCapacity: '12,000 kg',
+  contactPerson: 'Tejus B (Logistics Director)',
+  phone: '+91 836 248 1000',
+  status: 'ACTIVE',
+};
+
+export const DEV_PHARMACIES = [
+  {
+    id: 'PHARM-01',
+    name: 'KIMS LifeCare Pharmacy',
+    type: 'Hospital Campus Pharmacy',
+    address: 'KIMS Hospital Campus, Vidyanagar, Hubballi, Karnataka 580021',
+    landmark: 'Opposite Main Hospital Emergency Ward',
+    city: 'Hubballi',
+    coordinates: {
+      lat: 15.3715,
+      lng: 75.1235,
+    },
+    deliveryWindowStart: '09:00',
+    deliveryWindowEnd: '11:30',
+    deliveryWindowFormatted: '09:00 - 11:30 AM',
+    contactPerson: 'Dr. Ramesh Patil',
+    phone: '+91 836 222 5555',
+    email: 'kims.lifecare@hubballihospitals.org',
+    geocoded: true,
+    verificationStatus: 'VERIFIED_GPS',
+    activeOrdersCount: 4,
+    coldStorageAvailable: true,
+  },
+  {
+    id: 'PHARM-02',
+    name: 'Lifeline Medicos',
+    type: 'Retail & Emergency Chemist',
+    address: 'Court Circle, Lamington Road, Hubballi, Karnataka 580020',
+    landmark: 'Near District Court Complex',
+    city: 'Hubballi',
+    coordinates: {
+      lat: 15.3582,
+      lng: 75.1411,
+    },
+    deliveryWindowStart: '10:00',
+    deliveryWindowEnd: '13:00',
+    deliveryWindowFormatted: '10:00 AM - 01:00 PM',
+    contactPerson: 'Mr. Santosh Kulkarni',
+    phone: '+91 836 237 1200',
+    email: 'lifeline.hubballi@gmail.com',
+    geocoded: true,
+    verificationStatus: 'VERIFIED_GPS',
+    activeOrdersCount: 4,
+    coldStorageAvailable: true,
+  },
+  {
+    id: 'PHARM-03',
+    name: 'City Health Pharma',
+    type: 'Commercial Wholesale & Retail',
+    address: 'CBT Bus Terminal Road, Durgad Bail, Hubballi, Karnataka 580028',
+    landmark: 'Adjacent to City Bus Terminal (CBT)',
+    city: 'Hubballi',
+    coordinates: {
+      lat: 15.3490,
+      lng: 75.1385,
+    },
+    deliveryWindowStart: '11:00',
+    deliveryWindowEnd: '14:00',
+    deliveryWindowFormatted: '11:00 AM - 02:00 PM',
+    contactPerson: 'Mrs. Rekha Joshi',
+    phone: '+91 836 244 8899',
+    email: 'cityhealth.cbt@mediroute.partner.in',
+    geocoded: true,
+    verificationStatus: 'VERIFIED_GPS',
+    activeOrdersCount: 3,
+    coldStorageAvailable: false,
+  },
+  {
+    id: 'PHARM-04',
+    name: 'Dharwad Central MedStore',
+    type: 'District Distribution Chemist',
+    address: 'Subhas Road, Near Old Bus Stand, Dharwad, Karnataka 580001',
+    landmark: 'Opposite City Post Office',
+    city: 'Dharwad',
+    coordinates: {
+      lat: 15.4565,
+      lng: 75.0082,
+    },
+    deliveryWindowStart: '12:00',
+    deliveryWindowEnd: '15:30',
+    deliveryWindowFormatted: '12:00 PM - 03:30 PM',
+    contactPerson: 'Mr. Girish Hiremath',
+    phone: '+91 836 244 1122',
+    email: 'dharwad.central@karnatakadrugs.in',
+    geocoded: true,
+    verificationStatus: 'VERIFIED_GPS',
+    activeOrdersCount: 4,
+    coldStorageAvailable: true,
+  },
+  {
+    id: 'PHARM-05',
+    name: 'Jubilee Circle Pharma',
+    type: 'Retail Pharmacy & Surgical Supplies',
+    address: 'Jubilee Circle, PB Road Corridor, Dharwad, Karnataka 580008',
+    landmark: 'Next to University Gate Junction',
+    city: 'Dharwad',
+    coordinates: {
+      lat: 15.4628,
+      lng: 75.0145,
+    },
+    deliveryWindowStart: '13:30',
+    deliveryWindowEnd: '17:00',
+    deliveryWindowFormatted: '01:30 PM - 05:00 PM',
+    contactPerson: 'Dr. Vinay Deshpande',
+    phone: '+91 836 277 9900',
+    email: 'jubilee.pharma@dharwadcare.org',
+    geocoded: true,
+    verificationStatus: 'VERIFIED_GPS',
+    activeOrdersCount: 3,
+    coldStorageAvailable: false,
+  },
+];

@@ -1,0 +1,71 @@
+/* Data Table Styles */
+.mr-table-container {
+  background: var(--bg-surface, #111C2E);
+  border: 1px solid var(--border-color, #263750);
+  border-radius: var(--mr-radius-md);
+  overflow: hidden;
+  box-shadow: var(--mr-shadow-sm);
+}
+
+.mr-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.mr-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: var(--mr-text-sm);
+}
+
+.mr-table th {
+  background: var(--bg-surface-secondary, #17243A);
+  color: var(--text-secondary, #94A3B8);
+  font-size: var(--mr-text-xs);
+  font-weight: var(--mr-weight-bold);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: var(--mr-space-3) var(--mr-space-4);
+  border-bottom: 1px solid var(--border-color, #263750);
+  white-space: nowrap;
+}
+
+.mr-table th.sortable {
+  cursor: pointer;
+  user-select: none;
+}
+
+.mr-table th.sortable:hover {
+  color: var(--mr-cyan);
+}
+
+.mr-th-content {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mr-table td {
+  padding: var(--mr-space-3) var(--mr-space-4);
+  border-bottom: 1px solid var(--border-subtle, rgba(38, 55, 80, 0.6));
+  color: var(--text-primary, #F0F4FC);
+  vertical-align: middle;
+}
+
+.mr-table tbody tr {
+  transition: background var(--mr-transition-fast);
+}
+
+.mr-table tbody tr:hover {
+  background: var(--bg-surface-hover, #152238);
+}
+
+.mr-table tbody tr.clickable-row {
+  cursor: pointer;
+}
+
+.mr-table tbody tr:last-child td {
+  border-bottom: none;
+}
+

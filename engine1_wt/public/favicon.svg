@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="mr-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#35C8E8" />
+      <stop offset="100%" stop-color="#3978F6" />
+    </linearGradient>
+    <linearGradient id="mr-pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#20C997" />
+      <stop offset="100%" stop-color="#35C8E8" />
+    </linearGradient>
+    <filter id="glow-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#35C8E8" flood-opacity="0.4" />
+    </filter>
+  </defs>
+  <!-- Background Shield Node -->
+  <rect x="4" y="4" width="40" height="40" rx="12" fill="#0B1220" stroke="#263750" stroke-width="2"/>
+  
+  <!-- Interconnected Route Mesh -->
+  <path d="M12 24 L20 16 L28 22 L36 14" stroke="#263750" stroke-width="1.5" stroke-dasharray="2 2" />
+  
+  <!-- Medical Hexagon Ring -->
+  <path d="M24 8 L37 16 V32 L24 40 L11 32 V16 Z" stroke="url(#mr-glow)" stroke-width="2" fill="none" opacity="0.4" />
+  
+  <!-- Dynamic Route Vector (Arrow / Path) -->
+  <path d="M14 34 L21 21 L27 27 L34 14" stroke="url(#mr-glow)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow-shadow)" />
+  
+  <!-- Medicine Cross Core with Glow -->
+  <rect x="22" y="18" width="4" height="12" rx="2" fill="url(#mr-pulse)" />
+  <rect x="18" y="22" width="12" height="4" rx="2" fill="url(#mr-pulse)" />
+  
+  <!-- Hub Waypoints (Active Nodes) -->
+  <circle cx="14" cy="34" r="3" fill="#35C8E8" />
+  <circle cx="34" cy="14" r="3.5" fill="#20C997" stroke="#0B1220" stroke-width="1.5" />
+</svg>
+

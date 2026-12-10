@@ -1,0 +1,52 @@
+.mr-skeleton {
+  background: var(--bg-surface-secondary, #17243A);
+  position: relative;
+  overflow: hidden;
+  display: block;
+}
+
+.mr-feedback-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--mr-space-8) var(--mr-space-4);
+  border-radius: var(--mr-radius-md);
+  border: 1px dashed var(--border-color, #263750);
+  background: rgba(17, 28, 46, 0.4);
+}
+
+.mr-feedback-icon-ring {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(53, 200, 232, 0.08);
+  border: 1px solid rgba(53, 200, 232, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--mr-cyan);
+  margin-bottom: var(--mr-space-3);
+}
+
+.mr-feedback-icon-ring.ring-error {
+  background: var(--mr-status-error-bg);
+  border-color: var(--mr-status-error-border);
+  color: var(--mr-status-error);
+}
+
+.mr-feedback-title {
+  font-size: var(--mr-text-md);
+  font-weight: var(--mr-weight-bold);
+  color: var(--text-primary, #F0F4FC);
+  margin-bottom: var(--mr-space-1);
+}
+
+.mr-feedback-desc {
+  font-size: var(--mr-text-sm);
+  color: var(--text-secondary, #94A3B8);
+  max-width: 360px;
+  margin-bottom: var(--mr-space-4);
+}
+

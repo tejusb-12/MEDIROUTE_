@@ -1,0 +1,59 @@
+/**
+ * THEME: DRIVER MOBILE-FIRST FIELD INTERFACE (CLEAN LIGHT AESTHETIC)
+ * High-contrast daylight readability, minimum 48px touch targets, clear statuses
+ */
+
+.theme-driver {
+  --bg-primary: var(--mr-light-bg);
+  --bg-surface: var(--mr-light-surface);
+  --bg-surface-hover: var(--mr-light-surface-hover);
+  --bg-surface-secondary: var(--mr-light-secondary-surface);
+  --border-color: var(--mr-light-border);
+  --border-subtle: var(--mr-light-border-subtle);
+
+  --text-primary: var(--mr-light-text-primary);
+  --text-secondary: var(--mr-light-text-secondary);
+  --text-muted: var(--mr-light-text-muted);
+
+  --accent-primary: var(--mr-electric-blue);
+  --accent-primary-hover: var(--mr-electric-blue-hover);
+  --accent-cyan: var(--mr-cyan);
+  --accent-glow: rgba(57, 120, 246, 0.2);
+
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  color-scheme: light;
+}
+
+/* Touch-optimized container for Driver interface */
+.theme-driver .driver-mobile-shell {
+  max-width: 520px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background-color: var(--bg-surface);
+  box-shadow: 0 0 35px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+/* High-contrast Action Bar */
+.theme-driver .driver-action-bar {
+  position: sticky;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-top: 1px solid var(--border-color);
+  padding: var(--mr-space-4);
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.05);
+  z-index: var(--mr-z-header);
+}
+
+/* Large touch-friendly buttons for Drivers (min 48px target height) */
+.theme-driver .touch-btn-lg {
+  min-height: 52px;
+  font-size: var(--mr-text-md);
+  font-weight: var(--mr-weight-bold);
+  border-radius: var(--mr-radius-md);
+}
+

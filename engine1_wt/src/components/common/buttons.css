@@ -1,0 +1,166 @@
+/* Button Component Styles */
+.mr-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--mr-font-sans);
+  font-weight: var(--mr-weight-semibold);
+  border-radius: var(--mr-radius-sm);
+  transition: all var(--mr-transition-fast);
+  user-select: none;
+  white-space: nowrap;
+  position: relative;
+  overflow: hidden;
+}
+
+.mr-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Sizes */
+.mr-btn-sm {
+  height: 32px;
+  padding: 0 var(--mr-space-3);
+  font-size: var(--mr-text-xs);
+  gap: var(--mr-space-1);
+}
+
+.mr-btn-md {
+  height: 42px;
+  padding: 0 var(--mr-space-4);
+  font-size: var(--mr-text-sm);
+  gap: var(--mr-space-2);
+}
+
+.mr-btn-lg {
+  height: 50px;
+  padding: 0 var(--mr-space-6);
+  font-size: var(--mr-text-base);
+  gap: var(--mr-space-3);
+}
+
+/* Primary Variants */
+.mr-btn-primary.mr-btn-cyan {
+  background: var(--mr-gradient-brand);
+  color: #0B1220;
+  box-shadow: 0 2px 12px rgba(53, 200, 232, 0.25);
+  font-weight: var(--mr-weight-bold);
+}
+
+.mr-btn-primary.mr-btn-cyan:hover {
+  box-shadow: 0 4px 20px rgba(53, 200, 232, 0.45);
+}
+
+.mr-btn-primary.mr-btn-blue {
+  background: var(--mr-electric-blue);
+  color: #FFFFFF;
+  box-shadow: 0 2px 12px rgba(57, 120, 246, 0.25);
+}
+
+.mr-btn-primary.mr-btn-blue:hover {
+  background: var(--mr-electric-blue-hover);
+  box-shadow: 0 4px 20px rgba(57, 120, 246, 0.45);
+}
+
+.mr-btn-primary.mr-btn-success {
+  background: var(--mr-status-success);
+  color: #0B1220;
+  font-weight: var(--mr-weight-bold);
+}
+
+.mr-btn-primary.mr-btn-danger {
+  background: var(--mr-status-error);
+  color: #FFFFFF;
+}
+
+/* Secondary Variants */
+.mr-btn-secondary-outline {
+  background: transparent;
+  color: var(--text-primary, #F0F4FC);
+  border: 1px solid var(--border-color, #263750);
+}
+
+.mr-btn-secondary-outline:hover {
+  border-color: var(--mr-cyan);
+  background: rgba(53, 200, 232, 0.06);
+  color: var(--mr-cyan);
+}
+
+.mr-btn-secondary-subtle {
+  background: var(--bg-surface-secondary, #17243A);
+  color: var(--text-primary, #F0F4FC);
+  border: 1px solid var(--border-subtle, rgba(38, 55, 80, 0.6));
+}
+
+.mr-btn-secondary-subtle:hover {
+  background: var(--bg-surface-hover, #152238);
+  border-color: var(--border-color, #263750);
+}
+
+.mr-btn-secondary-ghost {
+  background: transparent;
+  color: var(--text-secondary, #94A3B8);
+}
+
+.mr-btn-secondary-ghost:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-primary, #F0F4FC);
+}
+
+/* Spinner */
+.mr-btn-spinner-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--mr-space-2);
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Icon Buttons */
+.mr-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--mr-radius-sm);
+  color: var(--text-secondary, #94A3B8);
+  transition: all var(--mr-transition-fast);
+}
+
+.mr-icon-btn-sm { width: 32px; height: 32px; }
+.mr-icon-btn-md { width: 40px; height: 40px; }
+.mr-icon-btn-lg { width: 48px; height: 48px; }
+
+.mr-icon-btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--mr-cyan);
+}
+
+.mr-icon-btn-outline {
+  border: 1px solid var(--border-color, #263750);
+}
+
+.mr-icon-btn-outline:hover {
+  border-color: var(--mr-cyan);
+  color: var(--mr-cyan);
+}
+
+.mr-icon-btn-surface {
+  background: var(--bg-surface-secondary, #17243A);
+  border: 1px solid var(--border-color, #263750);
+}
+
+.mr-icon-btn.active {
+  background: var(--mr-cyan-subtle);
+  color: var(--mr-cyan);
+  border-color: var(--mr-cyan);
+}
+
