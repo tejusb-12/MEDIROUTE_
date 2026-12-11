@@ -1,0 +1,513 @@
+/* Landing Page Styles with Cinematic Route Canvas */
+.mr-landing-page {
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+  background-color: var(--mr-dark-bg);
+  color: var(--mr-dark-text-primary);
+  display: flex;
+  flex-direction: column;
+}
+
+.mr-landing-grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+.mr-landing-glow-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  pointer-events: none;
+}
+
+.orb-1 {
+  top: -100px;
+  left: 20%;
+  width: 500px;
+  height: 500px;
+  background: rgba(53, 200, 232, 0.12);
+}
+
+.orb-2 {
+  top: 450px;
+  right: 15%;
+  width: 500px;
+  height: 500px;
+  background: rgba(57, 120, 246, 0.12);
+}
+
+.mr-landing-nav {
+  height: 72px;
+  padding: 0 var(--mr-space-8);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border-subtle, rgba(38, 55, 80, 0.6));
+  position: relative;
+  z-index: var(--mr-z-header);
+}
+
+.mr-landing-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--mr-space-3);
+  position: relative;
+}
+
+.mr-landing-logo-ring {
+  position: absolute;
+  left: -2px;
+  top: -2px;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  border: 1.5px solid var(--mr-cyan);
+}
+
+.mr-landing-logo-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--mr-gradient-brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.mr-logo-pulse {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #0B1220;
+}
+
+.mr-landing-titles {
+  display: flex;
+  flex-direction: column;
+}
+
+.mr-landing-title {
+  font-family: var(--mr-font-display);
+  font-size: var(--mr-text-lg);
+  font-weight: var(--mr-weight-black);
+  letter-spacing: 0.06em;
+  color: #FFFFFF;
+}
+
+.mr-landing-badge {
+  font-size: 8.5px;
+  font-weight: var(--mr-weight-bold);
+  letter-spacing: 0.18em;
+  color: var(--text-muted, #64748B);
+}
+
+.mr-landing-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--mr-space-3);
+}
+
+/* Hero Section */
+.mr-landing-hero {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: var(--mr-space-12) var(--mr-space-6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  z-index: 10;
+  flex: 1;
+}
+
+.mr-hero-badge-wrap {
+  margin-bottom: var(--mr-space-5);
+}
+
+.mr-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  border-radius: var(--mr-radius-full);
+  background: var(--bg-surface-secondary, #17243A);
+  border: 1px solid var(--border-color, #263750);
+  font-size: 11.5px;
+  font-weight: var(--mr-weight-bold);
+  letter-spacing: 0.08em;
+  color: var(--text-primary, #F0F4FC);
+}
+
+.mr-hero-headline {
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: var(--mr-weight-black);
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  max-width: 880px;
+  margin-bottom: var(--mr-space-5);
+  color: #FFFFFF;
+}
+
+.mr-hero-gradient-text {
+  background: var(--mr-gradient-brand);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.mr-hero-subhead {
+  font-size: clamp(0.95rem, 1.8vw, 1.15rem);
+  color: var(--text-secondary, #94A3B8);
+  max-width: 740px;
+  line-height: 1.6;
+  margin-bottom: var(--mr-space-6);
+}
+
+/* Route Network Canvas Container */
+.mr-network-visual-container {
+  width: 100%;
+  margin-bottom: var(--mr-space-12);
+  padding: var(--mr-space-5);
+  text-align: left;
+}
+
+.mr-network-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: var(--mr-space-3);
+  border-bottom: 1px solid var(--border-color, #263750);
+  margin-bottom: var(--mr-space-3);
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.mr-network-status-text {
+  font-size: 11px;
+  font-weight: var(--mr-weight-bold);
+  letter-spacing: 0.08em;
+  color: var(--text-secondary, #94A3B8);
+}
+
+.mr-network-hub-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--mr-cyan);
+  background: var(--bg-surface-secondary, #17243A);
+  border: 1px solid var(--border-color, #263750);
+  padding: 4px 10px;
+  border-radius: var(--mr-radius-full);
+}
+
+.mr-network-canvas-wrap {
+  width: 100%;
+  overflow-x: auto;
+  padding: var(--mr-space-2) 0;
+}
+
+.mr-network-svg {
+  width: 100%;
+  min-width: 720px;
+  height: auto;
+}
+
+.mr-animated-flow {
+  stroke-dasharray: 8 12;
+  animation: mr-flow-dash 3s linear infinite;
+}
+
+.mr-animated-flow-rev {
+  stroke-dasharray: 8 12;
+  animation: mr-flow-dash-rev 3s linear infinite;
+}
+
+@keyframes mr-flow-dash {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+
+@keyframes mr-flow-dash-rev {
+  to {
+    stroke-dashoffset: 40;
+  }
+}
+
+/* Vehicles Showcase Grid */
+.mr-vehicles-showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--mr-space-3);
+  padding-top: var(--mr-space-4);
+  border-top: 1px solid var(--border-color, #263750);
+}
+
+.mr-vehicle-badge-card {
+  display: flex;
+  align-items: center;
+  gap: var(--mr-space-3);
+  background: var(--bg-surface-secondary, #17243A);
+  border: 1px solid var(--border-color, #263750);
+  border-radius: var(--mr-radius-sm);
+  padding: var(--mr-space-3);
+}
+
+.mr-veh-icon-box {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--mr-radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.auto-box { background: rgba(53, 200, 232, 0.12); color: var(--mr-cyan); }
+.tempo-box { background: rgba(57, 120, 246, 0.12); color: var(--mr-electric-blue); }
+.truck-box { background: rgba(32, 201, 151, 0.12); color: var(--mr-status-success); }
+
+.mr-veh-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.mr-veh-meta strong {
+  font-size: 12.5px;
+  color: var(--text-primary, #F0F4FC);
+}
+
+.mr-veh-meta span {
+  font-size: 10.5px;
+  color: var(--text-secondary, #94A3B8);
+}
+
+/* Role Selection Section */
+.mr-role-selection-section {
+  width: 100%;
+  margin-bottom: var(--mr-space-12);
+  scroll-margin-top: 40px;
+}
+
+.mr-role-section-intro {
+  margin-bottom: var(--mr-space-8);
+}
+
+.mr-section-kicker {
+  font-size: 10.5px;
+  font-weight: var(--mr-weight-bold);
+  letter-spacing: 0.12em;
+  color: var(--mr-cyan);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.mr-section-headline {
+  font-size: var(--mr-text-2xl);
+  font-weight: var(--mr-weight-black);
+  color: #FFFFFF;
+}
+
+.mr-section-subhead {
+  font-size: var(--mr-text-sm);
+  color: var(--text-secondary, #94A3B8);
+  max-width: 620px;
+  margin: 6px auto 0;
+}
+
+.mr-role-cards-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--mr-space-6);
+  width: 100%;
+}
+
+.mr-role-card {
+  background: var(--bg-surface, #111C2E);
+  border: 1px solid var(--border-color, #263750);
+  border-radius: var(--mr-radius-xl);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  text-align: left;
+  position: relative;
+  box-shadow: var(--mr-shadow-md);
+  transition: all var(--mr-transition-base);
+}
+
+.mr-role-card:hover {
+  box-shadow: var(--mr-shadow-lg), 0 0 35px rgba(53, 200, 232, 0.16);
+}
+
+.mr-role-card.mr-role-manager:hover { border-color: var(--mr-cyan); }
+.mr-role-card.mr-role-driver:hover { border-color: var(--mr-electric-blue); }
+
+.mr-role-card-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--mr-space-3) var(--mr-space-5);
+  background: var(--bg-surface-secondary, #17243A);
+  border-bottom: 1px solid var(--border-color, #263750);
+}
+
+.mr-role-tag {
+  font-size: 10px;
+  font-weight: var(--mr-weight-bold);
+  letter-spacing: 0.1em;
+  color: var(--mr-cyan);
+}
+
+.tag-driver { color: var(--mr-electric-blue); }
+
+.mr-role-theme-tag {
+  font-size: 9.5px;
+  font-weight: var(--mr-weight-bold);
+  padding: 2px 8px;
+  border-radius: var(--mr-radius-full);
+  background: rgba(53, 200, 232, 0.1);
+  color: var(--mr-cyan);
+}
+
+.tag-light {
+  background: rgba(57, 120, 246, 0.1);
+  color: var(--mr-electric-blue);
+}
+
+.mr-role-card-body {
+  padding: var(--mr-space-6);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.mr-role-icon-box {
+  width: 58px;
+  height: 58px;
+  border-radius: var(--mr-radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--mr-space-4);
+}
+
+.box-manager {
+  background: rgba(53, 200, 232, 0.1);
+  color: var(--mr-cyan);
+  border: 1px solid rgba(53, 200, 232, 0.3);
+}
+
+.box-driver {
+  background: rgba(57, 120, 246, 0.1);
+  color: var(--mr-electric-blue);
+  border: 1px solid rgba(57, 120, 246, 0.3);
+}
+
+.mr-role-title {
+  font-size: var(--mr-text-xl);
+  font-weight: var(--mr-weight-bold);
+  color: var(--text-primary, #F0F4FC);
+  margin-bottom: var(--mr-space-2);
+}
+
+.mr-role-desc {
+  font-size: var(--mr-text-sm);
+  color: var(--text-secondary, #94A3B8);
+  line-height: 1.5;
+  margin-bottom: var(--mr-space-5);
+}
+
+.mr-role-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: var(--mr-space-6);
+  font-size: var(--mr-text-xs);
+  color: var(--text-muted, #64748B);
+  flex: 1;
+}
+
+/* Engine Architecture Explainer Banner */
+.mr-engine-banner {
+  width: 100%;
+  border-radius: var(--mr-radius-lg);
+  background: rgba(17, 28, 46, 0.6);
+  border: 1px solid var(--border-color, #263750);
+  padding: var(--mr-space-6);
+  text-align: left;
+}
+
+.mr-engine-banner-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: var(--mr-space-4);
+}
+
+.mr-engine-banner-title {
+  font-size: var(--mr-text-xs);
+  font-weight: var(--mr-weight-bold);
+  letter-spacing: 0.1em;
+  color: var(--text-primary, #F0F4FC);
+}
+
+.mr-engine-banner-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--mr-space-4);
+}
+
+.mr-engine-card {
+  background: var(--bg-surface-secondary, #17243A);
+  border: 1px solid var(--border-color, #263750);
+  border-radius: var(--mr-radius-sm);
+  padding: var(--mr-space-4);
+}
+
+.mr-engine-tag {
+  font-size: 10px;
+  font-weight: var(--mr-weight-bold);
+  color: var(--mr-cyan);
+  margin-bottom: 4px;
+}
+
+.mr-engine-card h5 {
+  font-size: var(--mr-text-sm);
+  color: var(--text-primary, #F0F4FC);
+  margin-bottom: 6px;
+}
+
+.mr-engine-card p {
+  font-size: 12px;
+  color: var(--text-secondary, #94A3B8);
+  line-height: 1.45;
+}
+
+/* Footer */
+.mr-landing-footer {
+  padding: var(--mr-space-6);
+  text-align: center;
+  font-size: var(--mr-text-xs);
+  color: var(--text-muted, #64748B);
+  border-top: 1px solid var(--border-subtle, rgba(38, 55, 80, 0.6));
+}
+
+.mr-footer-sub {
+  font-size: 11px;
+  margin-top: 4px;
+  color: var(--text-muted, #64748B);
+}
+
+@media (max-width: 900px) {
+  .mr-role-cards-container { grid-template-columns: 1fr; }
+  .mr-engine-banner-grid { grid-template-columns: 1fr; }
+  .mr-vehicles-showcase-grid { grid-template-columns: 1fr; }
+  .mr-landing-hero { padding: var(--mr-space-8) var(--mr-space-4); }
+}

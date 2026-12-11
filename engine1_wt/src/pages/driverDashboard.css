@@ -1,0 +1,535 @@
+/* ==========================================================================
+   MEDIROUTE — DRIVER DASHBOARD CSS
+   Mobile-First Delivery Interface for Field Drivers in Hubballi–Dharwad
+   ========================================================================== */
+
+.mr-driver-page {
+  min-height: 100vh;
+  background-color: var(--mr-light-bg, #F5F7FB);
+  color: var(--mr-light-text-primary, #172033);
+}
+
+.driver-mobile-shell {
+  max-width: 580px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #FFFFFF;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Driver Header */
+.mr-driver-header {
+  padding: var(--mr-space-4) var(--mr-space-4) var(--mr-space-3);
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--border-color, #E5EAF1);
+}
+
+.mr-driver-back-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--mr-radius-sm);
+  background: #EDF2F7;
+  color: #172033;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+}
+
+.mr-driver-role-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--mr-electric-blue);
+  display: block;
+}
+
+.mr-driver-name {
+  font-size: 16px;
+  font-weight: 800;
+  color: #172033;
+  margin: 0;
+}
+
+.mr-driver-switch-btn {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--mr-electric-blue);
+  background: rgba(57, 120, 246, 0.08);
+  border: 1px solid rgba(57, 120, 246, 0.2);
+  padding: 6px 12px;
+  border-radius: var(--mr-radius-full);
+  cursor: pointer;
+}
+
+/* Driver Profile & Switcher Row */
+.driver-switcher-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding: 6px 10px;
+  background: #F8FAFD;
+  border-radius: var(--mr-radius-md);
+  border: 1px solid #E5EAF1;
+}
+
+.driver-switcher-select {
+  background: transparent;
+  border: none;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--mr-electric-blue);
+  cursor: pointer;
+  outline: none;
+}
+
+/* Assigned Vehicle Card */
+.mr-driver-vehicle-card {
+  margin-top: var(--mr-space-3);
+  padding: var(--mr-space-3);
+  border-radius: var(--mr-radius-md);
+  background: #F8FAFD;
+  border: 1px solid #E5EAF1;
+  display: flex;
+  align-items: center;
+  gap: var(--mr-space-3);
+}
+
+.mr-driver-vehicle-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--mr-radius-sm);
+  background: rgba(57, 120, 246, 0.1);
+  color: var(--mr-electric-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mr-driver-vehicle-info {
+  flex: 1;
+}
+
+.mr-driver-vehicle-info strong {
+  font-size: 13px;
+  color: #172033;
+  display: block;
+}
+
+.mr-driver-vehicle-info p {
+  font-size: 11.5px;
+  color: #6B778C;
+  margin: 2px 0 0 0;
+}
+
+.mr-driver-route-id {
+  font-family: var(--mr-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--mr-electric-blue);
+  background: #FFFFFF;
+  padding: 2px 6px;
+  border-radius: 4px;
+  border: 1px solid #E5EAF1;
+}
+
+/* Payload Meter */
+.driver-payload-bar {
+  margin-top: 6px;
+}
+
+.driver-payload-track {
+  height: 5px;
+  background: #E5EAF1;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.driver-payload-fill {
+  height: 100%;
+  background: var(--mr-gradient-brand);
+  border-radius: 4px;
+}
+
+/* Today's Deliveries 4-Col Telemetry */
+.driver-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  padding: 10px 16px;
+  background: #F8FAFD;
+  border-bottom: 1px solid #E5EAF1;
+}
+
+.driver-stat-box {
+  text-align: center;
+  padding: 6px 4px;
+  background: #FFFFFF;
+  border: 1px solid #E5EAF1;
+  border-radius: var(--mr-radius-sm);
+}
+
+.driver-stat-val {
+  font-size: 15px;
+  font-weight: 800;
+  color: #172033;
+  line-height: 1.1;
+}
+
+.driver-stat-lbl {
+  font-size: 10px;
+  color: #6B778C;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-top: 2px;
+  display: block;
+}
+
+/* Segmented Tabs Control */
+.driver-tabs-bar {
+  display: flex;
+  background: #EDF2F7;
+  padding: 4px;
+  border-bottom: 1px solid #E5EAF1;
+}
+
+.driver-tab-btn {
+  flex: 1;
+  padding: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+  border: none;
+  background: transparent;
+  color: #6B778C;
+  cursor: pointer;
+  border-radius: var(--mr-radius-sm);
+  transition: all var(--mr-trans-fast);
+}
+
+.driver-tab-btn.active {
+  background: #FFFFFF;
+  color: var(--mr-electric-blue);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+/* NEXT PHARMACY HERO CARD */
+.next-pharmacy-hero {
+  margin: var(--mr-space-4) var(--mr-space-4) 0 var(--mr-space-4);
+  padding: var(--mr-space-4);
+  border-radius: var(--mr-radius-lg);
+  background: linear-gradient(135deg, rgba(57, 120, 246, 0.08) 0%, rgba(53, 200, 232, 0.08) 100%);
+  border: 1.5px solid var(--mr-electric-blue);
+  box-shadow: 0 4px 16px rgba(57, 120, 246, 0.12);
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10.5px;
+  font-weight: 800;
+  color: #FFFFFF;
+  background: var(--mr-electric-blue);
+  padding: 2px 8px;
+  border-radius: var(--mr-radius-full);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.hero-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: #172033;
+  margin: 0;
+}
+
+.hero-addr {
+  font-size: 12px;
+  color: #4A5568;
+  margin: 2px 0 10px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  background: #FFFFFF;
+  padding: 8px 12px;
+  border-radius: var(--mr-radius-md);
+  border: 1px solid #E5EAF1;
+  margin-bottom: 12px;
+}
+
+.hero-metric-lbl {
+  font-size: 10.5px;
+  color: #718096;
+}
+
+.hero-metric-val {
+  font-size: 13px;
+  font-weight: 700;
+  color: #172033;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* Map Container in Driver View */
+.driver-map-wrap {
+  margin: var(--mr-space-3) var(--mr-space-4) 0 var(--mr-space-4);
+  height: 220px;
+  border-radius: var(--mr-radius-lg);
+  overflow: hidden;
+  border: 1px solid #E5EAF1;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Stops list */
+.mr-driver-stops-list {
+  flex: 1;
+  padding: var(--mr-space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--mr-space-4);
+  overflow-y: auto;
+}
+
+.mr-driver-checkpoint-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: var(--mr-radius-full);
+  background: #EDF2F7;
+  font-size: 11px;
+  font-weight: 700;
+  color: #6B778C;
+  align-self: center;
+  border: 1px solid #E5EAF1;
+}
+
+.mr-driver-checkpoint-pill.pill-return {
+  background: #F1F5F9;
+  border-style: dashed;
+}
+
+.text-blue {
+  color: var(--mr-electric-blue);
+}
+
+/* Stop Card */
+.mr-driver-stop-card {
+  background: #FFFFFF;
+  border: 1px solid #E5EAF1;
+  border-radius: var(--mr-radius-lg);
+  padding: var(--mr-space-4);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: var(--mr-space-3);
+  transition: all var(--mr-trans-normal);
+}
+
+.mr-driver-stop-card.active-stop {
+  border-color: var(--mr-electric-blue);
+  box-shadow: 0 4px 20px rgba(57, 120, 246, 0.12);
+  border-width: 1.5px;
+}
+
+.mr-driver-stop-card.completed {
+  opacity: 0.8;
+  background: #FAFCFE;
+}
+
+.mr-stop-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--mr-space-2);
+}
+
+.mr-stop-number {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #EDF2F7;
+  color: #6B778C;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.mr-stop-number.num-active {
+  background: var(--mr-electric-blue);
+  color: #FFFFFF;
+}
+
+.mr-stop-number.num-completed {
+  background: var(--mr-status-success);
+  color: #FFFFFF;
+}
+
+.mr-stop-pharmacy {
+  font-size: 14px;
+  font-weight: 700;
+  color: #172033;
+  line-height: 1.25;
+}
+
+.mr-stop-address {
+  font-size: 11.5px;
+  color: #6B778C;
+  display: block;
+  margin-top: 2px;
+}
+
+.mr-stop-card-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--mr-space-4);
+  padding: 6px 10px;
+  background: #F8FAFD;
+  border-radius: var(--mr-radius-sm);
+  border: 1px solid #E5EAF1;
+}
+
+.mr-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  color: #6B778C;
+}
+
+.mr-meta-item strong {
+  color: #172033;
+}
+
+.mr-stop-demand-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 12px;
+  color: #172033;
+  background: #F8FAFD;
+  padding: 8px 10px;
+  border-radius: var(--mr-radius-sm);
+  border: 1px solid #E5EAF1;
+}
+
+.mr-demand-icon {
+  color: var(--mr-electric-blue);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.mr-stop-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--mr-space-2);
+  margin-top: 4px;
+}
+
+.mr-driver-contact-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px;
+  border-radius: var(--mr-radius-sm);
+  border: 1px solid #E5EAF1;
+  color: #172033;
+  font-size: 12px;
+  font-weight: 600;
+  background: #FFFFFF;
+  text-decoration: none;
+}
+
+.mr-driver-contact-btn:hover {
+  background: #F8FAFD;
+  color: var(--mr-electric-blue);
+}
+
+.mr-stop-completed-banner {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--mr-status-success);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 10px;
+  background: rgba(32, 201, 151, 0.1);
+  border-radius: var(--mr-radius-sm);
+}
+
+/* History List */
+.driver-history-list {
+  padding: var(--mr-space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--mr-space-3);
+}
+
+.driver-history-card {
+  padding: 12px;
+  background: #FFFFFF;
+  border: 1px solid #E5EAF1;
+  border-radius: var(--mr-radius-md);
+  border-left: 4px solid var(--mr-status-success);
+}
+
+/* Sticky Action Bar */
+.driver-action-bar {
+  padding: 12px 16px;
+  background: #FFFFFF;
+  border-top: 1px solid #E5EAF1;
+  position: sticky;
+  bottom: 0;
+}
+
+/* Handover Form in Modal */
+.handover-input {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: var(--mr-radius-md);
+  border: 1px solid #E5EAF1;
+  font-size: 13px;
+  margin-top: 4px;
+  outline: none;
+}
+
+.handover-input:focus {
+  border-color: var(--mr-electric-blue);
+}
+
+/* Responsive Touch Refinement */
+@media (max-width: 600px) {
+  .driver-mobile-shell {
+    max-width: 100%;
+    margin: 0;
+    box-shadow: none;
+    border-radius: 0;
+  }
+  .mr-driver-header {
+    padding: 12px 14px;
+  }
+  .driver-action-bar {
+    padding: 10px 14px;
+  }
+  .driver-stop-card {
+    padding: 12px;
+  }
+}
