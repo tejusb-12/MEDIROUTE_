@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 from contextlib import contextmanager
 from datetime import datetime
 import logging
@@ -11,15 +12,15 @@ from pymysql.cursors import DictCursor
 
 logger = logging.getLogger("mediroute.dbms.client")
 
-# Local XAMPP MySQL defaults; callers can pass an explicit config dict to override.
 DEFAULT_DB_CONFIG: Dict[str, Any] = {
-    "host": "127.0.0.1",
-    "port": 3306,
-    "user": "root",
-    "password": "",
-    "database": "mediroute_db",
+    "host": os.getenv("DB_HOST", "127.0.0.1"),
+    "port": int(os.getenv("DB_PORT", "3306")),
+    "user": os.getenv("DB_USER", "root"),
+    "password": os.getenv("DB_PASSWORD", ""),
+    "database": os.getenv("DB_NAME", "mediroute_db"),
     "charset": "utf8mb4",
     "autocommit": False,
+    "ssl": os.getenv("DB_SSL", "false").lower() in ("1", "true", "yes", "required"),
 }
 
 # Restrict dynamic UPDATE columns so unvalidated request keys cannot alter SQL identifiers.
@@ -64,16 +65,19 @@ class MediRouteDatabase:
         Opens a MySQL connection with autocommit disabled so multi-statement
         workflows either commit together or roll back cleanly on any failure.
         """
-        conn = pymysql.connect(
-            host=self.config["host"],
-            port=self.config["port"],
-            user=self.config["user"],
-            password=self.config["password"],
-            database=self.config["database"],
-            charset=self.config["charset"],
-            cursorclass=DictCursor,
-            autocommit=False,
-        )
+        connect_kwargs: Dict[str, Any] = {
+            "host": self.config["host"],
+            "port": int(self.config["port"]),
+            "user": self.config["user"],
+            "password": self.config["password"],
+            "database": self.config["database"],
+            "charset": self.config.get("charset", "utf8mb4"),
+            "cursorclass": DictCursor,
+            "autocommit": False,
+        }
+        if self.config.get("ssl"):
+            connect_kwargs["ssl"] = {"ssl": True}
+        conn = pymysql.connect(**connect_kwargs)
         try:
             yield conn
             conn.commit()
