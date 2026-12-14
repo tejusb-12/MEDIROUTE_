@@ -77,7 +77,6 @@ class ConstraintValidator:
             self._check_warehouse_endpoint(is_return=True),
         ]
 
-    # 1. Vehicle Capacity Constraint
     def _check_vehicle_capacity(self) -> ConstraintCheckResult:
         rule = ConstraintRule.VEHICLE_CAPACITY
         name = "Vehicle Payload Capacity"
@@ -124,7 +123,6 @@ class ConstraintValidator:
             suggestion,
         )
 
-    # 2. Driver Availability Constraint
     def _check_driver_availability(self) -> ConstraintCheckResult:
         rule = ConstraintRule.DRIVER_AVAILABILITY
         name = "Driver Availability & Roster"
@@ -157,7 +155,6 @@ class ConstraintValidator:
             "Driver rosters verified active. No action needed.",
         )
 
-    # 3. Driver Working Hours (8h Cap) Constraint
     def _check_driver_working_hours(self) -> ConstraintCheckResult:
         rule = ConstraintRule.DRIVER_WORKING_HOURS
         name = "Driver 8-Hour Daily Shift Cap"
@@ -196,7 +193,6 @@ class ConstraintValidator:
             affected_resource=affected_res,
         )
 
-    # 4. Pharmacy Delivery Time Windows Constraint
     def _check_pharmacy_time_windows(self) -> ConstraintCheckResult:
         rule = ConstraintRule.PHARMACY_TIME_WINDOWS
         name = "Pharmacy Delivery Time Windows"
@@ -239,7 +235,6 @@ class ConstraintValidator:
             "All destination time windows satisfied. Deliveries sequenced within verified receiving hours.",
         )
 
-    # 5. Vehicle Availability Constraint
     def _check_vehicle_availability(self) -> ConstraintCheckResult:
         rule = ConstraintRule.VEHICLE_AVAILABILITY
         name = "Vehicle Fleet Operational Status"
@@ -272,7 +267,6 @@ class ConstraintValidator:
             "Fleet operational status verified 100% ready for dispatch.",
         )
 
-    # 6. Route Feasibility Constraint
     def _check_route_feasibility(self) -> ConstraintCheckResult:
         rule = ConstraintRule.ROUTE_FEASIBILITY
         name = "Road Network Route Feasibility"
@@ -300,7 +294,6 @@ class ConstraintValidator:
             "Road network traversable. OSRM and verified PB Road matrices operational.",
         )
 
-    # 7. Exactly-Once Assignment Constraint
     def _check_exactly_once_assignment(self) -> ConstraintCheckResult:
         rule = ConstraintRule.EXACTLY_ONCE_ASSIGNMENT
         name = "Exactly-Once Order Assignment"
@@ -349,7 +342,6 @@ class ConstraintValidator:
             "Zero duplicate consignments. Perfect order conservation verified.",
         )
 
-    # 8. One Driver and One Vehicle Per Route
     def _check_one_driver_one_vehicle(self) -> ConstraintCheckResult:
         rule = ConstraintRule.ONE_DRIVER_ONE_VEHICLE
         name = "One Driver & Vehicle Per Route"
@@ -392,7 +384,6 @@ class ConstraintValidator:
             "Driver-to-vehicle assignments are strictly 1:1 without collision.",
         )
 
-    # 9 & 10. Warehouse Start / Return Invariants (shared parameterized check)
     def _check_warehouse_endpoint(self, is_return: bool) -> ConstraintCheckResult:
         wh = self.problem_input.warehouse
         rule = ConstraintRule.WAREHOUSE_RETURN_INVARIANT if is_return else ConstraintRule.WAREHOUSE_START_INVARIANT
