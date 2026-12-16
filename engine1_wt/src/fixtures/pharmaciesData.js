@@ -1,14 +1,3 @@
-/**
- * MEDIROUTE DEVELOPMENT FIXTURES — WAREHOUSE & PHARMACIES
- * -------------------------------------------------------------
- * NOTICE: These are temporary frontend development fixtures
- * used solely for UI preview and component testing during Phase 2.
- * They will be replaced by Engine 3 (DBMS MySQL) in Phase 6.
- * -------------------------------------------------------------
- * Standard Rule: The central distribution hub is strictly termed
- * WAREHOUSE (never depot).
- */
-
 export const DEV_WAREHOUSE = {
   id: 'WH-HUB-01',
   name: 'Hubballi Central Pharmaceutical Logistics Hub',

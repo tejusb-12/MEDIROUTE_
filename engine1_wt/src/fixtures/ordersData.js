@@ -1,11 +1,3 @@
-/**
- * MEDIROUTE DEVELOPMENT FIXTURES — 18 SAMPLE MEDICINE ORDERS
- * -------------------------------------------------------------
- * Distributed across 5 Hubballi–Dharwad partner pharmacies.
- * Each order contains multi-item pharmaceutical demands,
- * exact unit weights, time windows, and priority tags.
- */
-
 export const DEV_ORDERS = [
   {
     id: 'MR-101',

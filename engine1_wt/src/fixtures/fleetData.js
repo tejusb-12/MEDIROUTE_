@@ -1,12 +1,3 @@
-/**
- * MEDIROUTE DEVELOPMENT FIXTURES — FLEET & DRIVERS
- * -------------------------------------------------------------
- * Supports 3 strict vehicle classes:
- * 1. Cargo Auto (Class A) — 400 kg payload (Piaggio Ape / Bajaj)
- * 2. Mini Tempo (Class B) — 1,000 kg payload (Tata Ace / Mahindra Bolero)
- * 3. Delivery Truck (Class C) — 2,500 kg payload (Tata 407 / Eicher)
- */
-
 export const DEV_VEHICLES = [
   {
     id: 'VEH-01',

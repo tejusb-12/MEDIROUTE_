@@ -1,8 +1,3 @@
-/**
- * THEME: DRIVER MOBILE-FIRST FIELD INTERFACE (CLEAN LIGHT AESTHETIC)
- * High-contrast daylight readability, minimum 48px touch targets, clear statuses
- */
-
 .theme-driver {
   --bg-primary: var(--mr-light-bg);
   --bg-surface: var(--mr-light-surface);
@@ -25,7 +20,6 @@
   color-scheme: light;
 }
 
-/* Touch-optimized container for Driver interface */
 .theme-driver .driver-mobile-shell {
   max-width: 520px;
   margin: 0 auto;
@@ -36,7 +30,6 @@
   flex-direction: column;
 }
 
-/* High-contrast Action Bar */
 .theme-driver .driver-action-bar {
   position: sticky;
   bottom: 0;
@@ -49,7 +42,6 @@
   z-index: var(--mr-z-header);
 }
 
-/* Large touch-friendly buttons for Drivers (min 48px target height) */
 .theme-driver .touch-btn-lg {
   min-height: 52px;
   font-size: var(--mr-text-md);
