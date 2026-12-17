@@ -26,6 +26,7 @@ def get_db() -> MediRouteDatabase:
         "database": settings.DB_NAME,
         "charset": "utf8mb4",
         "autocommit": False,
+        "ssl": settings.DB_SSL,
     })
 
 

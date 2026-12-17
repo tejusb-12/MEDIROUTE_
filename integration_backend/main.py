@@ -81,10 +81,10 @@ def root_index():
         "service": "MediRoute API Gateway",
         "status": "ONLINE",
         "version": settings.VERSION,
-        "docs_url": "http://localhost:8000/docs",
-        "health_check": "http://localhost:8000/api/health",
-        "frontend_ui": "http://localhost:5173",
-        "message": "MediRoute backend is running. Open http://localhost:5173 for the app or http://localhost:8000/docs for Swagger.",
+        "docs_url": "/docs",
+        "health_check": "/api/health",
+        "frontend_ui": settings.FRONTEND_URL,
+        "message": "MediRoute backend is running.",
     }
 
 
@@ -149,4 +149,4 @@ async def websocket_notifications(websocket: WebSocket, token: Optional[str] = N
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run("main:app", host="127.0.0.1", port=8000, reload=True)
+    uvicorn.run("main:app", host=settings.HOST, port=settings.PORT, reload=(settings.APP_ENV != "production"))
