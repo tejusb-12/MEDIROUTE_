@@ -76,29 +76,19 @@ export const DriverDashboard = () => {
   const [activeTab, setActiveTab] = useState('active');
   const { toasts, showToast, dismissToast } = useToast();
 
-  // Fetch driver identity and route from backend (Rule: retrieve identity from backend)
   const fetchDriverData = useCallback(async () => {
     try {
-      // 1. Fetch authenticated driver profile
-      const profRes = await driverPortalService.getMyProfile();
-      if (profRes) {
-        setDriverProfile(profRes);
-      }
-
-      // 2. Fetch assigned route and ordered stops
-      const routeRes = await driverPortalService.getMyRoute();
+      const [profRes, routeRes, histRes] = await Promise.all([
+        driverPortalService.getMyProfile(),
+        driverPortalService.getMyRoute(),
+        driverPortalService.getMyHistory(),
+      ]);
+      if (profRes) setDriverProfile(profRes);
       if (routeRes) {
         setRouteData(routeRes);
-        if (routeRes.stops) {
-          setStops(routeRes.stops);
-        }
+        if (routeRes.stops) setStops(routeRes.stops);
       }
-
-      // 3. Fetch delivery audit history
-      const histRes = await driverPortalService.getMyHistory();
-      if (histRes?.history) {
-        setHistoryList(histRes.history);
-      }
+      if (histRes?.history) setHistoryList(histRes.history);
     } catch (err) {
       console.warn('Driver portal loading notice:', err.message);
     } finally {

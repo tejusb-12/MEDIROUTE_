@@ -105,7 +105,6 @@ export const RouteMap = ({
 
     markersRef.current.push(whMarker);
 
-    // 2. ADD PHARMACY STOP MARKERS
     DEV_PHARMACIES.forEach((pharm, idx) => {
       const stopNum = idx + 1;
       const pharmCoords = [pharm.coordinates.lat, pharm.coordinates.lng];
@@ -172,7 +171,6 @@ export const RouteMap = ({
       markersRef.current.push(marker);
     });
 
-    // 3. DRAW DAA ROUTE POLYLINES FROM HUBBALLI WAREHOUSE TO PHARMACY STOPS
     if (Array.isArray(routes) && routes.length > 0) {
       routes.forEach((routeObj) => {
         const stopCoords = (routeObj.stops || [])
@@ -212,7 +210,6 @@ export const RouteMap = ({
       });
     }
 
-    // 4. FIT BOUNDS INITIAL
     if (markersRef.current.length > 0) {
       map.fitBounds(bounds, { padding: [40, 40], maxZoom: 14 });
     }

@@ -4,13 +4,9 @@
 
 function resolveDefaultBaseUrl() {
   if (import.meta.env.VITE_API_BASE_URL) {
-    return import.meta.env.VITE_API_BASE_URL;
+    return import.meta.env.VITE_API_BASE_URL.replace(/\/+$/, '');
   }
-  // When running Vite dev server directly, proxy /api to FastAPI on port 8000.
-  if (typeof window !== 'undefined' && window.location.origin.includes('5173')) {
-    return '/api';
-  }
-  return 'http://127.0.0.1:8000/api';
+  return '/api';
 }
 
 async function parseErrorResponse(response) {
